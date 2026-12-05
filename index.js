@@ -118,6 +118,7 @@ export default async function kirLint({ root, react, convex: useConvex, untyped 
         "@eslint-community/eslint-comments/no-unlimited-disable": "error",
         "@typescript-eslint/ban-ts-comment": "error",
         "kir-lint/prefer-kind-discriminant": "error",
+        "kir-lint/no-history-comments": "error",
       },
     },
     {

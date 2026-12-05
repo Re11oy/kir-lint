@@ -217,3 +217,18 @@ untyped.run("no-conditional-spread", rules["no-conditional-spread"], {
     { code: `const doc = { ...(missing ? {} : { name }) };`, errors: [{ messageId: "spread" }] },
   ],
 });
+
+untyped.run("no-history-comments", rules["no-history-comments"], {
+  valid: [
+    { code: "// Bright Data drops the query string on retries.\nconst a = 1;" },
+    { code: "/** The organization's name, or null when Clerk no longer has it. */\nconst a = 1;" },
+    { code: "// eslint-disable-next-line no-console -- the CLI prints\nconsole.log(1);" },
+    { code: "const color = '#123456'; // brand blue" },
+  ],
+  invalid: [
+    { code: "// See #276 for the queue.\nconst a = 1;", errors: [{ messageId: "history" }] },
+    { code: "// Legacy field kept for old audits.\nconst a = 1;", errors: [{ messageId: "history" }] },
+    { code: "/* We used to parse HTML here. */\nconst a = 1;", errors: [{ messageId: "history" }] },
+    { code: "// Kept for old links that still carry s=business.\nconst a = 1;", errors: [{ messageId: "history" }] },
+  ],
+});
