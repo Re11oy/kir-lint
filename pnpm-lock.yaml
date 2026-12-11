@@ -13,8 +13,8 @@ importers:
         version: 4.8.1(eslint@10.16.0)
     devDependencies:
       '@convex-dev/eslint-plugin':
-        specifier: ^5.0.1
-        version: 5.0.1(convex@1.51.1)(eslint@10.16.0)
+        specifier: ^6.0.1
+        version: 6.0.1(convex@1.51.1)(eslint@10.16.0)
       eslint:
         specifier: ^10.15.0
         version: 10.16.0
@@ -103,10 +103,11 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@convex-dev/eslint-plugin@5.0.1':
-    resolution: {integrity: sha512-/zW1ihbthQ+ZRJhzjKVLosmQaLmsbayXu05o7JAKrWMZveBmMX/IuJo1XGZBlhEWL3cBBc1s6uI2XXDar/Pw1A==}
+  '@convex-dev/eslint-plugin@6.0.1':
+    resolution: {integrity: sha512-hw2npILpe1CZHLvewUW1Yy8IBGBw2sH5D6zDgGZitsVKBtsRpvVqxyXt898EXCvoMHcKVkbFP4GPvT+QAWrfSQ==}
     peerDependencies:
       convex: ^1.43.0
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
   '@esbuild/aix-ppc64@0.27.0':
     resolution: {integrity: sha512-KuZrd2hRjz01y5JK9mEBSD3Vj3mbCvemhT466rSuJYeE/hjuBrHfjjcjMdTm/sz7au+++sdbJZJmuBwQLuw68A==}
@@ -984,15 +985,15 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@convex-dev/eslint-plugin@5.0.1(convex@1.51.1)(eslint@10.16.0)':
+  '@convex-dev/eslint-plugin@6.0.1(convex@1.51.1)(eslint@10.16.0)':
     dependencies:
       '@typescript-eslint/parser': 8.58.2(eslint@10.16.0)(typescript@5.9.3)
       '@typescript-eslint/types': 8.58.2
       '@typescript-eslint/utils': 8.58.2(eslint@10.16.0)(typescript@5.9.3)
       convex: 1.51.1
+      eslint: 10.16.0
       typescript: 5.9.3
     transitivePeerDependencies:
-      - eslint
       - supports-color
 
   '@esbuild/aix-ppc64@0.27.0':
@@ -1204,8 +1205,8 @@ snapshots:
 
   '@typescript-eslint/project-service@8.58.2(typescript@5.9.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.58.2(typescript@5.9.3)
-      '@typescript-eslint/types': 8.58.2
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@5.9.3)
+      '@typescript-eslint/types': 8.74.0
       debug: 4.4.3
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -1231,6 +1232,10 @@ snapshots:
       '@typescript-eslint/visitor-keys': 8.74.0
 
   '@typescript-eslint/tsconfig-utils@8.58.2(typescript@5.9.3)':
+    dependencies:
+      typescript: 5.9.3
+
+  '@typescript-eslint/tsconfig-utils@8.74.0(typescript@5.9.3)':
     dependencies:
       typescript: 5.9.3
 
